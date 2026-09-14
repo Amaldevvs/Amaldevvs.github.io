@@ -1,0 +1,10 @@
+# Source resume PDF — contains passport number, date of birth and home address.
+# Keep it out of the public repository.
+*.pdf
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
