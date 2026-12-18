@@ -560,6 +560,7 @@ code {
   stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
 }
 .card__title { font-size: 1.08rem; margin-bottom: 16px; }
+.card__meta { margin: -10px 0 14px; font-size: 0.82rem; color: var(--text-subtle); line-height: 1.45; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li {
